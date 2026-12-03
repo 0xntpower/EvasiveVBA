@@ -44,7 +44,9 @@ Each technique lives in its own folder under `src/payloads/`. Every folder conta
 |---|---|
 | `AmsiNeutralize` | Neutralizes runtime content scans by relocating the engine's stored scan pointer to a return-success gadget in ntdll. |
 | `EtwSilence` | Silences user-mode ETW by clearing the cached enable bytes on every provider registration in the process. |
-| `Dropper` | The full chain in one module: both neutralizers, then WinHTTP fetch, manual mapping, and a threadless DllMain call. |
+| `Dropper_WinHTTP` | The full chain in one module: both neutralizers, then WinHTTP fetch, manual mapping, and a threadless DllMain call. |
+| `Dropper_ICMP` | Same chain, with the payload retrieved in ICMP echo replies from a custom responder. |
+| `Dropper_DNS` | Same chain, with the payload retrieved through DNS TXT record queries. |
 | `ReflectiveLoader_WinHTTP` | Fetches a DLL over HTTP(S) and manually maps it in-process; no file touches disk. |
 | `ReflectiveLoader_DNS` | Same mapper, with the payload retrieved through DNS TXT record queries. |
 | `ReflectiveLoader_ICMP` | Same mapper, with the payload carried inside ICMP echo packets. |

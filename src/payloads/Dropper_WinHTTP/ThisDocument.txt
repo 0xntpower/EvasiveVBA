@@ -2,12 +2,12 @@
 ' Fires the full chain when the .doc is opened.
 ' The module name must match the standard module you pasted the dropper into.
 
-' For Dropper_Standalone.bas:
+' For Dropper_WinHTTP_Standalone.bas:
 Private Sub Document_Open()
     RunCtx_Standalone.Run
 End Sub
 
-' For Dropper.bas (requires WinAPI_Core.bas also imported):
+' For Dropper_WinHTTP.bas (requires WinAPI_Core.bas also imported):
 ' Private Sub Document_Open()
 '     RunCtx.Run
 ' End Sub

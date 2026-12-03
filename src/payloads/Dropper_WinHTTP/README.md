@@ -1,4 +1,4 @@
-# Dropper (VBA)
+# Dropper — WinHTTP (VBA)
 
 The whole chain in one module. Paste into a standard module, set the config
 constants at the top, and wire `Document_Open` (see `ThisDocument.txt`). 64-bit
@@ -6,8 +6,8 @@ Office.
 
 Two variants, per repo convention:
 
-- `Dropper_Standalone.bas`: self-contained, paste and go
-- `Dropper.bas`: same logic, reuses `WinAPI_Core.bas` for shared declares
+- `Dropper_WinHTTP_Standalone.bas`: self-contained, paste and go
+- `Dropper_WinHTTP.bas`: same logic, reuses `WinAPI_Core.bas` for shared declares
 - Internal module names are neutral (`RunCtx` / `RunCtx_Standalone`), same
   convention as `ScanCtx` and `EvtCtx`.
 
